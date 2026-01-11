@@ -17,6 +17,11 @@
       "source": "./plugins/clarify"
     },
     {
+      "name": "dev",
+      "description": "Developer workflow tools: community scanning, technical decision-making",
+      "source": "./plugins/dev"
+    },
+    {
       "name": "interactive-review",
       "description": "Interactive markdown review with web UI for visual plan/document approval",
       "source": "./plugins/interactive-review"
